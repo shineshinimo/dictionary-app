@@ -5,6 +5,13 @@ All data is stored in **LocalStorage**, so your term list persists even after pa
 
 ---
 
+## 📸 Preview
+
+Live Preview Link:
+https://shineshinimo.github.io/dictionary-app/
+
+---
+
 ## 🚀 Tech Stack
 - **React 18**  
 - **Vite 4**  
@@ -78,11 +85,5 @@ src/
 2. The term is added to the `terms` array and sorted alphabetically.  
 3. The updated list is saved to `localStorage`.  
 4. The `TermList` component re-renders all `TermCard` components.
-
----
-
-## 📸 Preview
-
-Currently in progress...
 
 ---
